@@ -2,7 +2,7 @@
 
 Buku catatan digital untuk iPad, tablet Android, dan komputer — tulis tangan dengan Apple Pencil / S Pen, papan tulis tak terbatas, dokumen teks, dan kartu hafalan.
 
-**Buka:** https://averroes-dakwah.github.io/averroes-notes/
+**Buka:** https://averroes.my.id/averroes-notes/
 
 ## Pasang di tablet
 
